@@ -199,7 +199,7 @@ export const enTopics: Record<string, TopicContent> = {
     updated: 'Updated: October 2026',
   },
 
-  portile-sfinte: {
+  'portile-sfinte': {
     title: 'Why is it called the “Holy Gates”? | Triumphal Arch Chișinău',
     description:
       'The origin of the historic name “Holy Gates” of the Triumphal Arch in Chișinău and its link with the Cathedral of Christ’s Nativity.',
@@ -449,7 +449,7 @@ export const enTopics: Record<string, TopicContent> = {
         id: 'central',
         title: '5–10 minutes away',
         content:
-          '<strong>Ștefan cel Mare Central Park</strong>, the <strong>Alley of Classics</strong> and the <strong>Ștefan cel Mare Monument</strong> are a short walk to the north-east.',
+          '<strong>Ștefan cel Mare Central Park</strong>, the <strong>Alley of Classics</strong> and the <strong>Ștefan cel Mare Monument</strong> are a short walk west along the boulevard.',
       },
       {
         id: 'muzee',

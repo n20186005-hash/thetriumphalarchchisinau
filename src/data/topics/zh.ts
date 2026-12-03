@@ -1,5 +1,22 @@
 import type { TopicContent } from './types';
 
-// Chinese topic content will be added in a later batch (the site keeps the
-// Chinese homepage; topic pages are rolled out per the phased language plan).
-export const zhTopics: Record<string, TopicContent> = {};
+export const zhTopics: Record<string, TopicContent> = {
+  'in-apropiere': {
+    title: '基希讷乌凯旋门周边游览 | 步行路线与景点',
+    description: '从基希讷乌凯旋门出发，串联主教座堂、中央公园、市中心博物馆、剧院与老城街道。',
+    h1: '基希讷乌凯旋门周边游览',
+    intro: '凯旋门就在基希讷乌市中心。先逛凯旋门、钟楼和主教座堂，再沿大道或老城街道选择下一站。',
+    sections: [
+      { id: 'imediat', title: '从凯旋门就近出发', content: '从凯旋门面向主教座堂，沿公园走到钟楼。回到大道后往西，可在斯特凡大公塑像旁进入中央公园。' },
+      { id: 'central', title: '顺路看市中心建筑', content: '从广场沿大道向东，可看市政厅转角塔楼与管风琴音乐厅的入口柱列。想去老城，可穿过主教座堂公园，再接尤金·多加步行街。' },
+      { id: 'muzee', title: '留半天逛博物馆', content: '国家艺术博物馆和国家历史博物馆都在 1989 年 8 月 31 日街。按当天开放时段择一细看，时间充裕再走访另一馆。' },
+    ],
+    faq: [
+      { question: '凯旋门旁第一站去哪里？', answer: '从凯旋门沿公园步道去钟楼和基督圣诞主教座堂，三处可以连着看。' },
+      { question: '散步时在哪里休息？', answer: '往西走到斯特凡大公中央公园，沿林荫步道找长椅，休息后再看经典作家大道。' },
+      { question: '下雨还适合去哪？', answer: '可查看国家艺术博物馆和国家历史博物馆当天开放安排，选一馆留出完整参观时间。' },
+      { question: '晚上想看演出，去哪查场次？', answer: '选定国家歌剧与芭蕾舞剧院、管风琴音乐厅或市中心剧院后，看该场馆当天节目单和购票信息。' },
+      { question: '想逛老城，先往哪个方向走？', answer: '穿过主教座堂公园往尤金·多加步行街走，再按各地点的地图导航选择后续路线。' },
+    ],
+  },
+};

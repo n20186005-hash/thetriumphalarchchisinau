@@ -1,4 +1,5 @@
-import { useLocale } from 'next-intl';
+import NearbyPlaces from './NearbyPlaces';
+import { getPlaceInformation, labels, placesBySlug } from '@/data/topics/places';
 import type { Locale, Topic, TopicContent } from '@/data/topics/types';
 import { RELATED, topicLabel, getTopic } from '@/data/topics';
 
@@ -18,7 +19,10 @@ export default function TopicPage({
   topic: Topic;
   content: TopicContent;
 }) {
-  const l = useLocale() as Locale;
+  const l = locale;
+  const copy = labels[locale];
+  const place = placesBySlug.get(topic.slug);
+  const info = place && getPlaceInformation(place, locale);
   const selfUrl = `${localeUrl(locale)}/${topic.slug}`;
   const homeUrl = localeUrl(locale);
   const related = RELATED[topic.slug] || [];
@@ -50,7 +54,14 @@ export default function TopicPage({
     name: content.title,
     description: content.description,
     inLanguage: locale === 'zh' ? 'zh-CN' : locale,
-    about: { '@id': ATTRACTION_ID },
+    about: place && info ? {
+      '@type': 'TouristAttraction',
+      name: place.name[locale],
+      hasMap: info.map,
+      ...(place.image && { image: BASE_URL + place.image }),
+      ...(place.geo && { geo: { '@type': 'GeoCoordinates', latitude: place.geo[0], longitude: place.geo[1] } }),
+      address: { '@type': 'PostalAddress', ...(info.address && { streetAddress: info.address }), addressLocality: 'Chișinău', addressCountry: 'MD' },
+    } : { '@id': ATTRACTION_ID },
     isPartOf: { '@type': 'WebSite', name: 'The Triumphal Arch', url: homeUrl },
   };
 
@@ -88,6 +99,37 @@ export default function TopicPage({
         dangerouslySetInnerHTML={{ __html: content.intro }}
       />
 
+      {place && info && (
+        <>
+          <a href={info.map} className="inline-block mb-6 font-medium underline" style={{ color: 'var(--accent)' }}>{copy.map}</a>
+          {place.image && (
+            <figure className="mb-8">
+              {/* Local attraction photography does not require a runtime image optimizer. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={place.image} alt={place.name[locale]} width={place.imageSize?.[0]} height={place.imageSize?.[1]} className="h-auto w-full rounded-2xl" decoding="async" />
+              <figcaption className="text-sm mt-2" style={{ color: 'var(--text-muted)' }}>
+                <a href={place.imageSource ?? place.source} className="underline">{place.imageCredit ?? copy.source}</a>
+              </figcaption>
+            </figure>
+          )}
+          <section className="rounded-xl p-5 mb-8" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display text-xl font-semibold mb-2">{info.manager ? copy.operator : copy.visitor}</h2>
+            {info.manager && <p>{info.manager}</p>}
+            <a href={info.visitorInfo} className="underline" style={{ color: 'var(--accent)' }}>{copy.info}</a>
+          </section>
+          <section className="mb-10">
+            <h2 className="font-display text-2xl font-semibold mb-3">{copy.basics}</h2>
+            <dl className="space-y-3" style={{ color: 'var(--text-secondary)' }}>
+              <div><dt className="font-semibold">{copy.name}</dt><dd>{place.name.ro} · {info.address ? `${info.address}, ` : ''}{copy.city}</dd></div>
+              <div><dt className="font-semibold">{copy.access}</dt><dd>{info.access}</dd></div>
+              <div><dt className="font-semibold">{copy.tickets}</dt><dd>{info.tickets}</dd></div>
+            </dl>
+          </section>
+        </>
+      )}
+
+      {topic.slug === 'in-apropiere' && <NearbyPlaces locale={locale} index />}
+
       <div className="space-y-10">
         {content.sections.map((section) => (
           <section key={section.id} id={section.id}>
@@ -104,11 +146,30 @@ export default function TopicPage({
         ))}
       </div>
 
-      {content.updated && (
+      {!place && content.updated && (
         <p className="text-xs mt-8" style={{ color: 'var(--text-muted)' }}>
           {content.updated}
           {content.source ? ` · ${content.source}` : ''}
         </p>
+      )}
+
+      {info && (
+        <div className="mt-10 space-y-8">
+          <section>
+            <h2 className="font-display text-2xl font-semibold mb-3">{copy.directions}</h2>
+            <p className="mb-2" style={{ color: 'var(--text-secondary)' }}>{copy.routeTip}</p>
+            <a href={info.directions} className="underline" style={{ color: 'var(--accent)' }}>{copy.route}</a>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl font-semibold mb-3">{copy.photo}</h2>
+            <p style={{ color: 'var(--text-secondary)' }}>{info.photo}</p>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl font-semibold mb-3">{copy.reviews}</h2>
+            <a href={info.map} className="underline" style={{ color: 'var(--accent)' }}>{copy.readReviews}</a>
+          </section>
+          <a href={`/${locale}/in-apropiere#nearby-places`} className="underline" style={{ color: 'var(--accent)' }}>{copy.nearby}</a>
+        </div>
       )}
 
       <section className="mt-12">

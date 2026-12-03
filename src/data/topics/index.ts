@@ -1,16 +1,30 @@
 import { roTopics } from './ro';
 import { enTopics } from './en';
 import { zhTopics } from './zh';
+import { places, placesBySlug, placeContent } from './places';
 import type { Locale, Topic } from './types';
 
-export const TOPICS: Topic[] = Object.keys(roTopics)
-  .map((slug) => ({
+const topicSlugs = new Set([...Object.keys(roTopics), ...Object.keys(enTopics), ...Object.keys(zhTopics)]);
+
+export const TOPICS: Topic[] = [...topicSlugs].map((slug) => {
+  const place = placesBySlug.get(slug);
+  return {
     slug,
-    ro: roTopics[slug],
-    en: enTopics[slug],
-    zh: zhTopics[slug],
-  }))
-  .filter((t) => t.ro || t.en || t.zh);
+    ro: place ? placeContent(place, 'ro', roTopics[slug]) : roTopics[slug],
+    en: place ? placeContent(place, 'en', enTopics[slug]) : enTopics[slug],
+    zh: place ? placeContent(place, 'zh', zhTopics[slug]) : zhTopics[slug],
+  };
+});
+
+for (const place of places) {
+  if (topicSlugs.has(place.slug)) continue;
+  TOPICS.push({
+    slug: place.slug,
+    ro: placeContent(place, 'ro'),
+    en: placeContent(place, 'en'),
+    zh: placeContent(place, 'zh'),
+  });
+}
 
 export function getTopic(slug: string): Topic | undefined {
   return TOPICS.find((t) => t.slug === slug);

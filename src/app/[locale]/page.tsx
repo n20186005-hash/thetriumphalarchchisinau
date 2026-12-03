@@ -11,6 +11,7 @@ import RestorationSection from '@/components/RestorationSection';
 import RouteSection from '@/components/RouteSection';
 import PhotoSpotsSection from '@/components/PhotoSpotsSection';
 import Gallery from '@/components/Gallery';
+import NearbyPlaces from '@/components/NearbyPlaces';
 import TopicLinks from '@/components/TopicLinks';
 import Reviews from '@/components/Reviews';
 import FAQSection from '@/components/FAQSection';
@@ -40,6 +41,7 @@ export default async function HomePage({
         <RouteSection />
         <PhotoSpotsSection />
         <Gallery />
+        <NearbyPlaces locale={locale as 'ro' | 'en' | 'zh'} />
         <TopicLinks locale={(locale as 'ro' | 'en' | 'zh')} />
         <Reviews />
         <FAQSection />

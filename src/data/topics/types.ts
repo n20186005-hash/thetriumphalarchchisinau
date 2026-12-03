@@ -1,4 +1,7 @@
-export type TopicLocale = 'ro' | 'en' | 'zh';
+import type { Locale } from '@/i18n/routing';
+
+export type { Locale };
+export type TopicLocale = Locale;
 
 export interface TopicSection {
   id: string;
@@ -18,6 +21,7 @@ export interface TopicContent {
   intro: string; // intro paragraph (HTML allowed)
   sections: TopicSection[];
   faq: TopicFaq[];
+  source?: string;
   updated?: string; // verification date note
 }
 

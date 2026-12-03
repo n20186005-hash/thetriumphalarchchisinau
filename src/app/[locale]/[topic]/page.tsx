@@ -4,6 +4,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { TOPICS, getTopic, topicLocales } from '@/data/topics';
 import type { TopicContent } from '@/data/topics/types';
+import { placesBySlug } from '@/data/topics/places';
 import TopicPage from '@/components/TopicPage';
 
 const BASE_URL = 'https://www.thetriumphalarchchisinau.com';
@@ -41,6 +42,8 @@ export async function generateMetadata({
 
   const ogLocale = l === 'zh' ? 'zh_CN' : l === 'ro' ? 'ro_MD' : 'en_US';
 
+  const image = placesBySlug.get(slug)?.image;
+
   return {
     title: content.title,
     description: content.description,
@@ -52,6 +55,7 @@ export async function generateMetadata({
       siteName: 'The Triumphal Arch',
       locale: ogLocale,
       type: 'article',
+      ...(image && { images: [{ url: BASE_URL + image, alt: content.h1 }] }),
     },
   };
 }
