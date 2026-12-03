@@ -26,7 +26,13 @@
     "imageSize": [
       691,
       560
-    ]
+    ],
+    "nextStop": "monumentul-ion-si-doina",
+    "photoTip": {
+      "ro": "Cadrează partea de jos a turnului de la o distanță care lasă loc și pentru acoperiș.",
+      "en": "Step back from the tower base until the roof fits in the frame.",
+      "zh": "从塔基附近往后退，直到塔顶完整入镜。"
+    }
   },
   {
     "slug": "monumentul-ion-si-doina",
@@ -55,7 +61,13 @@
     "imageSize": [
       1024,
       733
-    ]
+    ],
+    "nextStop": "turnul-de-apa",
+    "photoTip": {
+      "ro": "Prinde cele două personaje și soclul într-un cadru vertical.",
+      "en": "Use a portrait frame for the two figures and their plinth.",
+      "zh": "用竖幅同时收进两个人物与基座。"
+    }
   },
   {
     "slug": "palatul-national-nicolae-sulac",
@@ -84,7 +96,13 @@
     "imageSize": [
       800,
       534
-    ]
+    ],
+    "nextStop": "biblioteca-nationala",
+    "photoTip": {
+      "ro": "Din piațeta din față, încadrează intrarea fără să stai în fluxul spectatorilor.",
+      "en": "Frame the entrance from the forecourt, leaving room for the audience queue.",
+      "zh": "在前广场拍入口，给排队观众留出通道。"
+    }
   },
   {
     "slug": "locul-de-temelie",
@@ -113,7 +131,13 @@
     "imageSize": [
       750,
       500
-    ]
+    ],
+    "nextStop": "biserica-mazarache",
+    "photoTip": {
+      "ro": "Apropie-te pentru literele inscripției, apoi arată piatra în contextul potecii.",
+      "en": "Move in for the lettering, then show the stone in the context of the path.",
+      "zh": "先近拍碑文，再退回步道拍纪念石和周边环境。"
+    }
   },
   {
     "slug": "circul-de-stat",
@@ -142,7 +166,13 @@
     "imageSize": [
       815,
       542
-    ]
+    ],
+    "nextStop": "biserica-constantin-si-elena",
+    "photoTip": {
+      "ro": "Cadrează relieful acrobaților și conturul circular din spațiul public.",
+      "en": "Frame the acrobat relief and the circular outline from public space.",
+      "zh": "在公共区域把杂技演员浮雕和环形轮廓一同入镜。"
+    }
   },
   {
     "slug": "biblioteca-hasdeu",
@@ -171,7 +201,13 @@
     "imageSize": [
       1024,
       525
-    ]
+    ],
+    "nextStop": "opera-maria-biesu",
+    "photoTip": {
+      "ro": "Din trotuarul de pe bulevard, aliniază intrarea cu ferestrele etajelor.",
+      "en": "From the boulevard pavement, line up the doorway and upper windows.",
+      "zh": "在大道的人行道上找角度，把入口和楼上窗列对齐。"
+    }
   },
   {
     "slug": "opera-maria-biesu",
@@ -200,7 +236,13 @@
     "imageSize": [
       1024,
       683
-    ]
+    ],
+    "nextStop": "palatul-prezidential",
+    "photoTip": {
+      "ro": "Din piațetă, retrage-te până când intră toată fațada în cadru.",
+      "en": "Step back across the forecourt until the full frontage fits.",
+      "zh": "在前广场后退几步，让剧院整面立面入镜。"
+    }
   },
   {
     "slug": "palatul-prezidential",
@@ -229,7 +271,13 @@
     "imageSize": [
       1024,
       682
-    ]
+    ],
+    "nextStop": "parlamentul-moldovei",
+    "photoTip": {
+      "ro": "Fotografiază din spațiul public pentru a surprinde contrastul dintre sticlă și piatră.",
+      "en": "Use the public pavement to capture the contrast between glass and stone.",
+      "zh": "在人行道拍玻璃和浅色石材的对比。"
+    }
   },
   {
     "slug": "biserica-sfantul-nicolae",
@@ -258,7 +306,13 @@
     "imageSize": [
       772,
       536
-    ]
+    ],
+    "nextStop": "casa-herta",
+    "photoTip": {
+      "ro": "Din dreptul intrării, folosește un cadru vertical pentru turn și cupolă.",
+      "en": "Use a vertical frame from near the entrance to include tower and dome.",
+      "zh": "从入口附近竖拍，把塔楼和穹顶同收进画面。"
+    }
   },
   {
     "slug": "casa-herta",
@@ -287,7 +341,13 @@
     "imageSize": [
       703,
       418
-    ]
+    ],
+    "nextStop": "parlamentul-moldovei",
+    "photoTip": {
+      "ro": "Folosește un cadru strâns pentru ancadramentele ferestrelor și ornamentația vilei.",
+      "en": "Use a tight frame for the window surrounds and villa ornament.",
+      "zh": "用近景拍窗框和宅邸的装饰细节。"
+    }
   },
   {
     "slug": "parlamentul-moldovei",
@@ -316,7 +376,13 @@
     "imageSize": [
       1024,
       686
-    ]
+    ],
+    "nextStop": "casa-herta",
+    "photoTip": {
+      "ro": "Din trotuar, caută o poziție din care se văd ambele aripi ale clădirii.",
+      "en": "Find a spot on the pavement where both wings of the building are visible.",
+      "zh": "在人行道找能同时看到大楼两翼的位置。"
+    }
   },
   {
     "slug": "primaria-chisinau",
@@ -345,7 +411,13 @@
     "imageSize": [
       1024,
       682
-    ]
+    ],
+    "nextStop": "sala-cu-orga",
+    "photoTip": {
+      "ro": "Din lungul trotuarului, pune turnul de colț între cele două fațade.",
+      "en": "Look along the pavement and frame the corner tower between the two fronts.",
+      "zh": "沿人行道斜向取景，把转角塔楼夹在两面外墙之间。"
+    }
   },
   {
     "slug": "sala-cu-orga",
@@ -374,7 +446,13 @@
     "imageSize": [
       901,
       600
-    ]
+    ],
+    "nextStop": "teatrul-mihai-eminescu",
+    "photoTip": {
+      "ro": "Fotografiază porticul pe diagonală pentru a face vizibilă adâncimea coloanelor.",
+      "en": "Photograph the portico at an angle to show the depth of its columns.",
+      "zh": "从斜侧拍门廊，带出柱列的进深。"
+    }
   },
   {
     "slug": "piata-centrala",
@@ -403,7 +481,13 @@
     "imageSize": [
       1024,
       683
-    ]
+    ],
+    "nextStop": "teatrul-satiricus",
+    "photoTip": {
+      "ro": "Fotografiază afișajul produselor cu acordul comerciantului, fără a îngusta culoarul.",
+      "en": "With the vendor’s permission, photograph a produce display without blocking the aisle.",
+      "zh": "征得摊主同意后，可拍一处商品陈列，站位留出通道。"
+    }
   },
   {
     "slug": "gara-feroviara",
@@ -432,7 +516,13 @@
     "imageSize": [
       1024,
       847
-    ]
+    ],
+    "nextStop": "manastirea-ciuflea",
+    "photoTip": {
+      "ro": "Din piața gării, lasă suficient loc în cadru pentru arcul central și trepte.",
+      "en": "From the station forecourt, leave room for the central arch and steps.",
+      "zh": "在站前广场取景，留足空间拍进中央拱门和台阶。"
+    }
   },
   {
     "slug": "manastirea-ciuflea",
@@ -461,7 +551,13 @@
     "imageSize": [
       851,
       470
-    ]
+    ],
+    "nextStop": "gara-feroviara",
+    "photoTip": {
+      "ro": "Din apropierea intrării, lasă spațiu deasupra fațadei pentru cupole.",
+      "en": "Near the entrance, leave enough room above the frontage for the domes.",
+      "zh": "从入口附近取景，给外墙上方的金顶留出空间。"
+    }
   },
   {
     "slug": "biserica-sfanta-teodora",
@@ -490,7 +586,13 @@
     "imageSize": [
       843,
       561
-    ]
+    ],
+    "nextStop": "biserica-sfantul-pantelimon",
+    "photoTip": {
+      "ro": "Fotografiază lateral pentru a vedea repetiția deschiderilor arcuite.",
+      "en": "Shoot obliquely to show the repetition of the arched openings.",
+      "zh": "从侧面拍，能看出一排拱形开口的重复节奏。"
+    }
   },
   {
     "slug": "casa-muzeu-sciusev",
@@ -519,7 +621,13 @@
     "imageSize": [
       1024,
       594
-    ]
+    ],
+    "nextStop": "muzeul-national-de-istorie",
+    "photoTip": {
+      "ro": "Pune intrarea și una dintre ferestre în același cadru pentru a arăta scara casei.",
+      "en": "Frame the doorway with one window to convey the scale of the house.",
+      "zh": "把门和邻近的一扇窗放进同一个画面，表现故居的尺度。"
+    }
   },
   {
     "slug": "muzeul-de-etnografie",
@@ -548,7 +656,13 @@
     "imageSize": [
       1024,
       481
-    ]
+    ],
+    "nextStop": "turnul-de-apa",
+    "photoTip": {
+      "ro": "Începe cu o vedere frontală a intrării, apoi apropie-te pentru motivele decorative.",
+      "en": "Start with the entrance straight on, then move closer for its decorative motifs.",
+      "zh": "先拍入口正面，再靠近拍纹样。"
+    }
   },
   {
     "slug": "casa-muzeu-puskin",
@@ -577,7 +691,13 @@
     "imageSize": [
       1024,
       530
-    ]
+    ],
+    "nextStop": "monumentul-victimelor-ghetoului",
+    "photoTip": {
+      "ro": "Din curte, caută un cadru care arată casa și cât de aproape este de alee.",
+      "en": "From the courtyard, frame the house with the path to show its small scale.",
+      "zh": "从院内把小屋和小径一起拍，能看出故居的体量。"
+    }
   },
   {
     "slug": "muzeul-de-istorie-militara",
@@ -606,7 +726,13 @@
     "imageSize": [
       1024,
       768
-    ]
+    ],
+    "nextStop": "manastirea-ciuflea",
+    "photoTip": {
+      "ro": "Începe cu vederea clădirii din stradă, apoi întreabă despre fotografierea exponatelor.",
+      "en": "Start with the street view of the building, then ask about photographing exhibits.",
+      "zh": "先从街上拍馆舍，展厅内拍摄前向馆方询问。"
+    }
   },
   {
     "slug": "biblioteca-nationala",
@@ -635,7 +761,13 @@
     "imageSize": [
       1024,
       581
-    ]
+    ],
+    "nextStop": "palatul-national-nicolae-sulac",
+    "photoTip": {
+      "ro": "Din dreptul intrării, prinde treptele și întregul șir de ferestre.",
+      "en": "From the entrance side, include the steps and the full row of windows.",
+      "zh": "从入口一侧把台阶和整排窗户拍进画面。"
+    }
   },
   {
     "slug": "teatrul-mihai-eminescu",
@@ -664,7 +796,13 @@
     "imageSize": [
       1024,
       548
-    ]
+    ],
+    "nextStop": "sala-cu-orga",
+    "photoTip": {
+      "ro": "Fotografiază din dreptul bulevardului pentru a include treptele și porticul.",
+      "en": "Shoot from the boulevard side to include the steps and the columned portico.",
+      "zh": "从大道一侧取景，把台阶和柱廊同框。"
+    }
   },
   {
     "slug": "teatrul-satiricus",
@@ -693,7 +831,13 @@
     "imageSize": [
       800,
       554
-    ]
+    ],
+    "nextStop": "teatrul-cehov",
+    "photoTip": {
+      "ro": "Prinde în același cadru afișele și intrarea, păstrând liber accesul.",
+      "en": "Frame the posters with the entrance while keeping the doorway clear.",
+      "zh": "把海报和入口同框，拍摄时留出进出空间。"
+    }
   },
   {
     "slug": "teatrul-eugene-ionesco",
@@ -722,7 +866,13 @@
     "imageSize": [
       1024,
       680
-    ]
+    ],
+    "nextStop": "biserica-armeneasca",
+    "photoTip": {
+      "ro": "Fotografiază numele teatrului de la intrare, împreună cu afișul spectacolului ales.",
+      "en": "Frame the theatre’s name at the entrance with the poster for your chosen show.",
+      "zh": "在入口拍下剧院名称和所选剧目的海报。"
+    }
   },
   {
     "slug": "biserica-mazarache",
@@ -751,7 +901,13 @@
     "imageSize": [
       1024,
       822
-    ]
+    ],
+    "nextStop": "locul-de-temelie",
+    "photoTip": {
+      "ro": "Din apropierea porții, încadrează volumul compact al bisericii și panta.",
+      "en": "From near the gate, frame the compact church together with the slope.",
+      "zh": "在院门附近把教堂紧凑的外形和坡地一起入镜。"
+    }
   },
   {
     "slug": "biserica-armeneasca",
@@ -780,7 +936,13 @@
     "imageSize": [
       700,
       525
-    ]
+    ],
+    "nextStop": "teatrul-eugene-ionesco",
+    "photoTip": {
+      "ro": "De lângă intrare, încadrează poarta și fațada bisericii din spatele ei.",
+      "en": "Near the entrance, frame the gate together with the church behind it.",
+      "zh": "在入口附近把院门与后方教堂一同入镜。"
+    }
   },
   {
     "slug": "catedrala-providenta-divina",
@@ -809,7 +971,13 @@
     "imageSize": [
       960,
       720
-    ]
+    ],
+    "nextStop": "opera-maria-biesu",
+    "photoTip": {
+      "ro": "Din stradă, centrează intrarea pentru un cadru care păstrează simetria fațadei.",
+      "en": "From the street, centre the entrance to keep the façade symmetrical in the frame.",
+      "zh": "从街上以入口为中心拍正面，突出立面对称布局。"
+    }
   },
   {
     "slug": "biserica-sfantul-pantelimon",
@@ -838,7 +1006,13 @@
     "imageSize": [
       1024,
       682
-    ]
+    ],
+    "nextStop": "biserica-sfanta-teodora",
+    "photoTip": {
+      "ro": "Apropie-te dinspre trotuar pentru a fotografia alternanța zidăriei de lângă arcade.",
+      "en": "Move closer from the pavement to photograph the bands of masonry by the arches.",
+      "zh": "在人行道靠近外墙，拍拱券旁相间的砖石。"
+    }
   },
   {
     "slug": "biserica-constantin-si-elena",
@@ -867,7 +1041,13 @@
     "imageSize": [
       1024,
       674
-    ]
+    ],
+    "nextStop": "circul-de-stat",
+    "photoTip": {
+      "ro": "Folosește un cadru care arată biserica și apropierea cimitirului, cu respect pentru morminte.",
+      "en": "Frame the church in relation to the churchyard, keeping clear of the graves.",
+      "zh": "把教堂与院内墓园的相对位置拍进去，并与墓碑保持距离。"
+    }
   },
   {
     "slug": "monumentul-victimelor-ghetoului",
@@ -896,7 +1076,13 @@
     "imageSize": [
       1024,
       768
-    ]
+    ],
+    "nextStop": "casa-muzeu-puskin",
+    "photoTip": {
+      "ro": "Păstrează inscripția lizibilă și evită să fotografiezi persoanele care depun flori.",
+      "en": "Keep the inscription legible and avoid photographing people laying flowers.",
+      "zh": "让纪念碑文字清楚可读，避开正在献花的人。"
+    }
   },
   {
     "slug": "teatrul-cehov",
@@ -925,7 +1111,13 @@
     "imageSize": [
       1024,
       687
-    ]
+    ],
+    "nextStop": "teatrul-satiricus",
+    "photoTip": {
+      "ro": "Din spațiul public, aliniază numele teatrului și intrarea în același cadru.",
+      "en": "From public space, include the theatre name and entrance in the same frame.",
+      "zh": "在公共区域取景，把剧院名称和入口同框。"
+    }
   },
   {
     "slug": "biserica-sfantul-gheorghe",
@@ -954,7 +1146,13 @@
     "imageSize": [
       405,
       720
-    ]
+    ],
+    "nextStop": "piata-centrala",
+    "photoTip": {
+      "ro": "Din stradă, folosește un cadru vertical pentru a arăta turnul deasupra intrării.",
+      "en": "From the street, use a vertical frame to show the tower above the entrance.",
+      "zh": "从街上竖拍，表现入口上方的窄塔。"
+    }
   },
   {
     "slug": "muzeul-national-de-arta",
@@ -980,7 +1178,13 @@
     "imageSize": [
       1050,
       713
-    ]
+    ],
+    "nextStop": "muzeul-national-de-istorie",
+    "photoTip": {
+      "ro": "Pornește de la fațada din strada 31 August 1989, apoi urmează regulile galeriilor.",
+      "en": "Start at the 31 August 1989 Street frontage, then follow gallery photography rules.",
+      "zh": "先在 1989 年 8 月 31 日街拍主馆立面，进展厅后按馆内规定拍摄。"
+    }
   },
   {
     "slug": "muzeul-national-de-istorie",
@@ -1010,7 +1214,13 @@
     "imageSize": [
       1024,
       713
-    ]
+    ],
+    "nextStop": "muzeul-national-de-arta",
+    "photoTip": {
+      "ro": "Din curte, retrage-te până cuprinzi clădirea fostului gimnaziu.",
+      "en": "Step back in the courtyard until the former school building fits in frame.",
+      "zh": "在院内退后几步，把原学校建筑完整入镜。"
+    }
   },
   {
     "slug": "parcul-stefan-cel-mare",
@@ -1040,7 +1250,13 @@
     "imageSize": [
       1024,
       682
-    ]
+    ],
+    "nextStop": "aleea-clasicilor",
+    "photoTip": {
+      "ro": "Fotografiază din axa aleii pentru a surprinde fântâna și arborii de pe ambele laturi.",
+      "en": "Shoot along the path axis to frame the fountain with trees on both sides.",
+      "zh": "沿步道中轴拍摄，让喷泉和两侧树木同框。"
+    }
   },
   {
     "slug": "strada-eugen-doga",
@@ -1070,7 +1286,13 @@
     "imageSize": [
       1024,
       656
-    ]
+    ],
+    "nextStop": "parcul-catedralei",
+    "photoTip": {
+      "ro": "Prinde clapele din pavaj dintr-un unghi jos, lăsând trecătorilor loc.",
+      "en": "Use a low angle for the piano-key paving while leaving room for pedestrians.",
+      "zh": "用低机位拍钢琴键铺装，给行人留出通道。"
+    }
   },
   {
     "slug": "aleea-clasicilor",
@@ -1100,7 +1322,13 @@
     "imageSize": [
       1024,
       681
-    ]
+    ],
+    "nextStop": "monumentul-stefan-cel-mare",
+    "photoTip": {
+      "ro": "Alege un bust și păstrează numele de pe soclu în cadru.",
+      "en": "Pick a bust and keep the name on its plinth in frame.",
+      "zh": "选一座半身像拍，并把基座的姓名留在画面里。"
+    }
   },
   {
     "slug": "catedrala-nasterea-domnului",
@@ -1116,10 +1344,6 @@
       "zh": "这座十九世纪三十年代兴建的教堂以多立克式门廊围合立面。回望时可看见主堂、钟楼与凯旋门形成一条轴线。"
     },
     "source": "https://visit.chisinau.md/en/obiective_turistice/catedrala-nasterea-domnului-clopotnita-arcul-de-triumf/",
-    "geo": [
-      47.0247023,
-      28.8326867
-    ],
     "image": "/nearby/catedrala-nasterea-domnului.webp",
     "existing": true,
     "history": {
@@ -1130,7 +1354,13 @@
     "imageSize": [
       561,
       561
-    ]
+    ],
+    "nextStop": "clopotnita-catedralei",
+    "photoTip": {
+      "ro": "Din aleea laterală, încadrează două porticuri pentru a vedea planul simetric.",
+      "en": "From a side path, frame two porticos to show the symmetrical plan.",
+      "zh": "从侧面步道拍两面柱廊，体现建筑对称布局。"
+    }
   },
   {
     "slug": "monumentul-stefan-cel-mare",
@@ -1160,7 +1390,13 @@
     "imageSize": [
       1024,
       683
-    ]
+    ],
+    "nextStop": "parcul-stefan-cel-mare",
+    "photoTip": {
+      "ro": "Dinspre alee, include crucea ridicată și soclul în același cadru.",
+      "en": "From the path, include the raised cross and plinth in the same frame.",
+      "zh": "从步道取景，把高举的十字架和塑像基座都拍进去。"
+    }
   },
   {
     "slug": "clopotnita-catedralei",
@@ -1188,7 +1424,13 @@
     "imageSize": [
       1050,
       788
-    ]
+    ],
+    "nextStop": "catedrala-nasterea-domnului",
+    "photoTip": {
+      "ro": "Cadrează turnul din direcția arcului, cu catedrala în fundal.",
+      "en": "Frame the bell tower from the arch side, with the cathedral behind it.",
+      "zh": "从凯旋门方向拍钟楼，把主教座堂留在背景中。"
+    }
   },
   {
     "slug": "parcul-catedralei",
@@ -1214,7 +1456,13 @@
     "imageSize": [
       561,
       561
-    ]
+    ],
+    "nextStop": "strada-eugen-doga",
+    "photoTip": {
+      "ro": "Dintr-o alee laterală, folosește copacii pentru a încadra unul dintre porticuri.",
+      "en": "Use the trees on a side path to frame one of the cathedral porticos.",
+      "zh": "从侧面步道借树木做前景，框住教堂的一面柱廊。"
+    }
   },
   {
     "slug": "piata-marii-adunari-nationale",
@@ -1242,6 +1490,12 @@
     "imageSize": [
       992,
       744
-    ]
+    ],
+    "nextStop": "parcul-catedralei",
+    "photoTip": {
+      "ro": "De pe marginea dinspre parc, lasă spațiu liber în cadru în fața arcului.",
+      "en": "From the park side, leave open space in front of the arch in the frame.",
+      "zh": "从靠公园的一侧取景，在拱门前保留一段开阔的广场。"
+    }
   }
 ]

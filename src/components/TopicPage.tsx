@@ -1,5 +1,5 @@
 import NearbyPlaces from './NearbyPlaces';
-import { getPlaceInformation, labels, placesBySlug } from '@/data/topics/places';
+import { getPlaceInformation, labels, placesBySlug, visitCopy } from '@/data/topics/places';
 import type { Locale, Topic, TopicContent } from '@/data/topics/types';
 import { RELATED, topicLabel, getTopic } from '@/data/topics';
 
@@ -21,6 +21,7 @@ export default function TopicPage({
 }) {
   const l = locale;
   const copy = labels[locale];
+  const visit = visitCopy[locale];
   const place = placesBySlug.get(topic.slug);
   const info = place && getPlaceInformation(place, locale);
   const selfUrl = `${localeUrl(locale)}/${topic.slug}`;
@@ -112,9 +113,10 @@ export default function TopicPage({
               </figcaption>
             </figure>
           )}
-          <section className="rounded-xl p-5 mb-8" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
-            <h2 className="font-display text-xl font-semibold mb-2">{info.manager ? copy.operator : copy.visitor}</h2>
-            {info.manager && <p>{info.manager}</p>}
+          <section id="about-attraction" className="rounded-xl p-5 mb-8" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display text-xl font-semibold mb-2">{visit.about(place.name[locale])}</h2>
+            {info.manager && <p className="font-medium mb-2">{visit.manager(info.manager)}</p>}
+            <p className="leading-relaxed mb-3">{place.history[locale]}</p>
             <a href={info.visitorInfo} className="underline" style={{ color: 'var(--accent)' }}>{copy.info}</a>
           </section>
           <section className="mb-10">
@@ -153,12 +155,21 @@ export default function TopicPage({
         </p>
       )}
 
-      {info && (
+      {place && info && (
         <div className="mt-10 space-y-8">
           <section>
             <h2 className="font-display text-2xl font-semibold mb-3">{copy.directions}</h2>
-            <p className="mb-2" style={{ color: 'var(--text-secondary)' }}>{copy.routeTip}</p>
-            <a href={info.directions} className="underline" style={{ color: 'var(--accent)' }}>{copy.route}</a>
+            <a href={info.transit} className="underline" style={{ color: 'var(--accent)' }}>{visit.transit}</a>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl font-semibold mb-3">{visit.walk}</h2>
+            <ol className="list-decimal pl-6 space-y-2" style={{ color: 'var(--text-secondary)' }}>
+              <li>{visit.start} <a href={info.directions} className="underline" style={{ color: 'var(--accent)' }}>{copy.route}</a></li>
+              <li>{place.summary[locale]}</li>
+              <li>{visit.onward} <a href={`/${locale}/${info.nextStop.slug}`} className="underline" style={{ color: 'var(--accent)' }}>{info.nextStop.name[locale]}</a>
+                {' · '}<a href={info.onward} className="underline" style={{ color: 'var(--accent)' }}>{visit.onwardRoute}</a>
+              </li>
+            </ol>
           </section>
           <section>
             <h2 className="font-display text-2xl font-semibold mb-3">{copy.photo}</h2>
