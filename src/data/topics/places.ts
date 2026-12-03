@@ -1,5 +1,5 @@
 import type { Locale, TopicContent } from './types';
-import records from './places.json';
+import records from './place-records.json';
 
 type Kind = 'museum' | 'outdoor' | 'show' | 'exterior' | 'library' | 'church' | 'market' | 'station' | 'memorial';
 
