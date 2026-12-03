@@ -6,6 +6,8 @@ import { TOPICS, getTopic, topicLocales } from '@/data/topics';
 import type { TopicContent } from '@/data/topics/types';
 import { placesBySlug } from '@/data/topics/places';
 import TopicPage from '@/components/TopicPage';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 
 const BASE_URL = 'https://www.thetriumphalarchchisinau.com';
 
@@ -74,7 +76,11 @@ export default async function TopicRoute({
 
   return (
     <>
-      <TopicPage locale={l} topic={topic} content={content} />
+      <Header inner locales={topicLocales(topic)} />
+      <main className="pt-16">
+        <TopicPage locale={l} topic={topic} content={content} />
+      </main>
+      <Footer />
     </>
   );
 }
