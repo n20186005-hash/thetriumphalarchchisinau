@@ -1,8 +1,10 @@
 import type { Locale } from '@/i18n/routing';
 import { TOPICS, topicLocales } from '@/data/topics';
 
+import { placesBySlug } from '@/data/topics/places';
+
 export default function TopicLinks({ locale }: { locale: Locale }) {
-  const topics = TOPICS.filter((t) => topicLocales(t).includes(locale));
+  const topics = TOPICS.filter((t) => topicLocales(t).includes(locale) && (!placesBySlug.has(t.slug) || placesBySlug.get(t.slug)?.existing));
   if (topics.length === 0) return null;
 
   const heading =

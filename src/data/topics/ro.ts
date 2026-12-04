@@ -201,7 +201,7 @@ export const roTopics: Record<string, TopicContent> = {
     updated: 'Actualizat: Octombrie 2026',
   },
 
-  portile-sfinte: {
+  'portile-sfinte': {
     title: 'De ce se numește „Porțile Sfinte” | Arcul de Triumf Chișinău',
     description:
       'Originea denumirii istorice „Porțile Sfinte” a Arcului de Triumf din Chișinău și legătura cu Catedrala „Nașterea Domnului”.',
@@ -451,7 +451,7 @@ export const roTopics: Record<string, TopicContent> = {
         id: 'central',
         title: 'La 5–10 minute',
         content:
-          '<strong>Parcul Central „Ștefan cel Mare”</strong>, <strong>Aleea Clasicilor</strong> și <strong>Monumentul Ștefan cel Mare</strong> se află la o plimbare scurtă spre nord-est.',
+          '<strong>Parcul Central „Ștefan cel Mare”</strong>, <strong>Aleea Clasicilor</strong> și <strong>Monumentul Ștefan cel Mare</strong> se află la o plimbare scurtă spre vest, de-a lungul bulevardului.',
       },
       {
         id: 'muzee',
