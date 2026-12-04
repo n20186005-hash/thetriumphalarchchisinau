@@ -11,8 +11,6 @@ import Footer from '@/components/Footer';
 
 const BASE_URL = 'https://www.thetriumphalarchchisinau.com';
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   const params: { locale: string; topic: string }[] = [];
   for (const topic of TOPICS) {
@@ -68,7 +66,8 @@ export default async function TopicRoute({
   params: Promise<{ locale: string; topic: string }>;
 }) {
   const { locale, topic: slug } = await params;
-  const l = (['zh', 'ro', 'en'].includes(locale) ? locale : 'ro') as Locale;
+  if (!routing.locales.includes(locale as Locale)) notFound();
+  const l = locale as Locale;
   const topic = getTopic(slug);
   if (!topic || !topic[l]) notFound();
   setRequestLocale(l);
