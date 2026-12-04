@@ -1,5 +1,5 @@
 import NearbyPlaces from './NearbyPlaces';
-import { getPlaceInformation, labels, placesBySlug, visitCopy } from '@/data/topics/places';
+import { getPlaceInformation, guideCopy, labels, placesBySlug, visitCopy } from '@/data/topics/places';
 import type { Locale, Topic, TopicContent } from '@/data/topics/types';
 import { RELATED, topicLabel, getTopic } from '@/data/topics';
 
@@ -22,6 +22,7 @@ export default function TopicPage({
   const l = locale;
   const copy = labels[locale];
   const visit = visitCopy[locale];
+  const guide = guideCopy[locale];
   const place = placesBySlug.get(topic.slug);
   const info = place && getPlaceInformation(place, locale);
   const selfUrl = `${localeUrl(locale)}/${topic.slug}`;
@@ -96,13 +97,19 @@ export default function TopicPage({
         {content.h1}
       </h1>
 
-      <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}
-        dangerouslySetInnerHTML={{ __html: content.intro }}
-      />
+      {place && info && (
+        <div className="mb-6 space-y-2" style={{ color: 'var(--text-secondary)' }}>
+          <p>{info.kind} · {copy.city}</p>
+          <p><strong>{copy.access}</strong> · {info.access}</p>
+          <div className="flex flex-wrap gap-4" style={{ color: 'var(--accent)' }}>
+            <a href={info.map} className="underline">{copy.map}</a>
+            <a href={info.map} className="underline">{copy.readReviews}</a>
+          </div>
+        </div>
+      )}
 
       {place && info && (
         <>
-          <a href={info.map} className="inline-block mb-6 font-medium underline" style={{ color: 'var(--accent)' }}>{copy.map}</a>
           {place.image && (
             <figure className="mb-8">
               {/* Local attraction photography does not require a runtime image optimizer. */}
@@ -113,22 +120,55 @@ export default function TopicPage({
               </figcaption>
             </figure>
           )}
+          <section className="mb-8">
+            <h2 className="font-display text-2xl font-semibold mb-3">{guide.explore}</h2>
+            <p className="leading-relaxed" dangerouslySetInnerHTML={{ __html: content.intro }} />
+          </section>
+          <section className="mb-8">
+            <h2 className="font-display text-2xl font-semibold mb-3">{guide.tips}</h2>
+            <p className="leading-relaxed">{info.tip}</p>
+          </section>
+          <section className="mb-8">
+            <h2 className="font-display text-2xl font-semibold mb-3">{guide.highlights}</h2>
+            <p className="leading-relaxed">{place.existing ? place.summary[locale] : info.photo}</p>
+          </section>
           <section id="about-attraction" className="rounded-xl p-5 mb-8" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
             <h2 className="font-display text-xl font-semibold mb-2">{visit.about(place.name[locale])}</h2>
             {info.manager && <p className="font-medium mb-2">{visit.manager(info.manager)}</p>}
-            <p className="leading-relaxed mb-3">{place.history[locale]}</p>
+            <p className="mb-3">{place.history[locale].split(/(?<=[。.!?])(?=\s|[\p{Script=Han}])/u)[0]}</p>
             <a href={info.visitorInfo} className="underline" style={{ color: 'var(--accent)' }}>{copy.info}</a>
           </section>
           <section className="mb-10">
             <h2 className="font-display text-2xl font-semibold mb-3">{copy.basics}</h2>
-            <dl className="space-y-3" style={{ color: 'var(--text-secondary)' }}>
-              <div><dt className="font-semibold">{copy.name}</dt><dd>{place.name.ro} · {info.address ? `${info.address}, ` : ''}{copy.city}</dd></div>
-              <div><dt className="font-semibold">{copy.access}</dt><dd>{info.access}</dd></div>
-              <div><dt className="font-semibold">{copy.tickets}</dt><dd>{info.tickets}</dd></div>
-            </dl>
+            <table className="w-full text-left text-sm">
+              <tbody className="[&_th]:align-top [&_th]:pr-4 [&_th]:py-2 [&_td]:py-2">
+                <tr><th scope="row">{copy.name}</th><td>{place.name.ro}</td></tr>
+                <tr><th scope="row">{guide.kind}</th><td>{info.kind}</td></tr>
+                <tr><th scope="row">{guide.location}</th><td>{info.address ? `${info.address}, ` : ''}{copy.city}{!info.address && place.geo ? ` · ${place.geo.join(', ')}` : ''}</td></tr>
+                {info.manager && <tr><th scope="row">{guide.operator}</th><td>{info.manager}</td></tr>}
+              </tbody>
+            </table>
+          </section>
+          <section className="mb-8">
+            <h2 className="font-display text-2xl font-semibold mb-3">{copy.access}</h2>
+            <p>{info.access}</p>
+          </section>
+          <section className="mb-8">
+            <h2 className="font-display text-2xl font-semibold mb-3">{copy.tickets}</h2>
+            <p>{info.tickets}</p>
+          </section>
+          <section className="mb-8">
+            <h2 className="font-display text-2xl font-semibold mb-3">{copy.directions}</h2>
+            <a href={info.transit} className="underline" style={{ color: 'var(--accent)' }}>{visit.transit}</a>
+          </section>
+          <section className="mb-10">
+            <h2 className="font-display text-2xl font-semibold mb-3">{guide.history}</h2>
+            <p className="leading-relaxed">{place.history[locale]}</p>
           </section>
         </>
       )}
+
+      {!place && <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }} dangerouslySetInnerHTML={{ __html: content.intro }} />}
 
       {topic.slug === 'in-apropiere' && <NearbyPlaces locale={locale} index />}
 
@@ -158,26 +198,35 @@ export default function TopicPage({
       {place && info && (
         <div className="mt-10 space-y-8">
           <section>
-            <h2 className="font-display text-2xl font-semibold mb-3">{copy.directions}</h2>
-            <a href={info.transit} className="underline" style={{ color: 'var(--accent)' }}>{visit.transit}</a>
-          </section>
-          <section>
             <h2 className="font-display text-2xl font-semibold mb-3">{visit.walk}</h2>
             <ol className="list-decimal pl-6 space-y-2" style={{ color: 'var(--text-secondary)' }}>
               <li>{visit.start} <a href={info.directions} className="underline" style={{ color: 'var(--accent)' }}>{copy.route}</a></li>
-              <li>{place.summary[locale]}</li>
+              <li>{info.tip}</li>
               <li>{visit.onward} <a href={`/${locale}/${info.nextStop.slug}`} className="underline" style={{ color: 'var(--accent)' }}>{info.nextStop.name[locale]}</a>
                 {' · '}<a href={info.onward} className="underline" style={{ color: 'var(--accent)' }}>{visit.onwardRoute}</a>
               </li>
             </ol>
           </section>
           <section>
+            <h2 className="font-display text-2xl font-semibold mb-3">{guide.notice}</h2>
+            <p>{info.access}</p>
+          </section>
+          <section>
             <h2 className="font-display text-2xl font-semibold mb-3">{copy.photo}</h2>
             <p style={{ color: 'var(--text-secondary)' }}>{info.photo}</p>
           </section>
           <section>
+            <h2 className="font-display text-2xl font-semibold mb-3">{guide.stay}</h2>
+            <p>{guide.stayTip}</p>
+          </section>
+          <section>
             <h2 className="font-display text-2xl font-semibold mb-3">{copy.reviews}</h2>
             <a href={info.map} className="underline" style={{ color: 'var(--accent)' }}>{copy.readReviews}</a>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl font-semibold mb-3">{guide.location}</h2>
+            <p>{info.address ?? place.name.ro} · {copy.city}</p>
+            <a href={info.map} className="underline" style={{ color: 'var(--accent)' }}>{copy.map}</a>
           </section>
           <a href={`/${locale}/in-apropiere#nearby-places`} className="underline" style={{ color: 'var(--accent)' }}>{copy.nearby}</a>
         </div>

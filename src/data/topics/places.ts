@@ -10,6 +10,7 @@ interface Place {
   summary: Record<Locale, string>;
   history: Record<Locale, string>;
   photoTip: Record<Locale, string>;
+  visitTip: Record<Locale, string>;
   nextStop: string;
   source: string;
   geo?: number[];
@@ -197,6 +198,54 @@ export const visitCopy = {
   },
 };
 
+export const guideCopy = {
+  ro: {
+    explore: "Explorează locul",
+    tips: "Recomandări de vizitare",
+    highlights: "Ce merită remarcat",
+    kind: "Tipul obiectivului",
+    location: "Adresă și hartă",
+    operator: "Administrare",
+    history: "Istorie, arhitectură și experiență",
+    notice: "Ce să ai în vedere",
+    stay: "Unde să te cazezi",
+    stayTip: "Caută cazare în centrul Chișinăului, în jurul Arcului de Triumf, pentru a porni pe jos pe acest traseu.",
+    how: "Cum organizez oprirea?",
+    where: "De unde încep traseul?",
+    kinds: { museum: "Muzeu", outdoor: "Reper în aer liber", show: "Sală de spectacole", exterior: "Clădire de văzut din exterior", library: "Bibliotecă", church: "Lăcaș de cult", market: "Piață comercială", station: "Gară feroviară", memorial: "Memorial" },
+  },
+  en: {
+    explore: "Explore the attraction",
+    tips: "Visit tips",
+    highlights: "What to look for",
+    kind: "Attraction type",
+    location: "Address and map",
+    operator: "Management",
+    history: "History, architecture and experience",
+    notice: "Good to know",
+    stay: "Where to stay",
+    stayTip: "Look for accommodation in central Chișinău near the Triumphal Arch if you want to start this route on foot.",
+    how: "How should I plan this stop?",
+    where: "Where does the route start?",
+    kinds: { museum: "Museum", outdoor: "Outdoor landmark", show: "Performance venue", exterior: "Building exterior", library: "Library", church: "Place of worship", market: "Market", station: "Railway station", memorial: "Memorial" },
+  },
+  zh: {
+    explore: "探索景点",
+    tips: "游览建议",
+    highlights: "景区特色",
+    kind: "景点类型",
+    location: "地址与地图",
+    operator: "管理主体",
+    history: "发现魅力",
+    notice: "游览须知",
+    stay: "住宿建议",
+    stayTip: "想从凯旋门步行串游，可以住在基希讷乌市中心、凯旋门附近。",
+    how: "到这里怎么安排参观顺序？",
+    where: "这条步行路线从哪里开始？",
+    kinds: { museum: "博物馆", outdoor: "室外地标", show: "演出场馆", exterior: "建筑外观", library: "图书馆", church: "宗教场所", market: "市场", station: "火车站", memorial: "纪念地" },
+  },
+};
+
 function mapDestination(place: Place) {
   return [place.name.ro, addresses[place.slug], 'Chișinău, Moldova'].filter(Boolean).join(', ');
 }
@@ -222,6 +271,8 @@ export function getPlaceInformation(place: Place, locale: Locale) {
     access: schedule?.[0] ?? access,
     tickets: schedule?.[1] ?? tickets,
     photo: place.photoTip[locale],
+    tip: place.visitTip[locale],
+    kind: guideCopy[locale].kinds[place.kind],
     nextStop,
     address,
     map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`,
@@ -250,6 +301,8 @@ export function placeContent(place: Place, locale: Locale, existing?: TopicConte
       { question: visitCopy[locale].again, answer: visitCopy[locale].answer(info.nextStop.name[locale]) },
       { question: copy.photoQuestion, answer: info.photo },
       { question: copy.see, answer: place.summary[locale] },
+      { question: guideCopy[locale].how, answer: info.tip },
+      { question: guideCopy[locale].where, answer: visitCopy[locale].start },
       ...(existing?.faq ?? []),
     ],
   };
