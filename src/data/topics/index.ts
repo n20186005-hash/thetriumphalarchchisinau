@@ -1,6 +1,7 @@
 import { roTopics } from './ro';
 import { enTopics } from './en';
 import { zhTopics } from './zh';
+import { waterTowerSupply } from './water-tower-supply';
 import { places, placesBySlug, placeContent } from './places';
 import type { Locale, Topic } from './types';
 
@@ -26,6 +27,8 @@ for (const place of places) {
   });
 }
 
+TOPICS.push(waterTowerSupply);
+
 export function getTopic(slug: string): Topic | undefined {
   return TOPICS.find((t) => t.slug === slug);
 }
@@ -41,6 +44,8 @@ export function topicLocales(topic: Topic): Locale[] {
 
 // Curated cross-links between topics (used on each topic page).
 export const RELATED: Record<string, string[]> = {
+  'turnul-de-apa': ['turnul-de-apa-sistemul-de-apa'],
+  'turnul-de-apa-sistemul-de-apa': ['turnul-de-apa'],
   istorie: ['arhitectura', 'restaurare', 'portile-sfinte', 'piata-marii-adunari-nationale', 'chisinau-vs-bucuresti'],
   arhitectura: ['istorie', 'clopotul', 'ceasul', 'locatie-harta', 'traseu-arhitectural'],
   ceasul: ['arhitectura', 'clopotul', 'istorie'],
