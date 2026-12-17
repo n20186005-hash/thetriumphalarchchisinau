@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Arcul de Triumf din Chișinău: istorie și ghid de vizitare",
-    "description": "Descoperă istoria Arcului de Triumf din Chișinău, cum ajungi, unde poți fotografia monumentul și ce poți vizita în apropiere. Ghid independent."
+    "title": "Arcul de Triumf din Chișinău – istorie și vedere din piață",
+    "description": "De ce a fost construit Arcul de Triumf din Chișinău pentru un clopot de 6,4 tone? Vezi de unde se aliniază arcul, clopotnița și catedrala și pe unde continui pe jos."
   },
   "header": {
     "home": "Acasă",
@@ -21,7 +21,7 @@
   },
   "intro": {
     "title": "Despre Arcul de Triumf",
-    "description": "<strong>Arcul de Triumf din Chișinău</strong>, cunoscut și sub denumirea istorică de Porțile Sfinte, este un monument situat în Piața Marii Adunări Naționale, în centrul capitalei Republicii Moldova. Este unul dintre cele mai cunoscute simboluri arhitecturale ale Chișinăului și se află chiar lângă Catedrala Mitropolitană „Nașterea Domnului”. Construit în perioada 1840–1841 pentru a comemora victoria Imperiului Rus în Războiul Ruso-Turc (1828–1829), monumentul este o atracție gratuită, accesibilă tot timpul anului, și punctul de plecare ideal pentru o plimbare prin centrul istoric al orașului.",
+    "description": "<strong>Arcul de Triumf din Chișinău</strong> · Republica Moldova — Din Piața Marii Adunări Naționale, privește prin arc spre parc. În dreptul deschiderii vei vedea clopotnița, iar în spatele ei se află Catedrala „Nașterea Domnului”. Fă câțiva pași într-o parte ca să vezi două dintre cele patru arcade deodată.",
     "breadcrumb": [
       "Arcul de Triumf",
       "Chișinău",
@@ -30,32 +30,36 @@
     ],
     "nearbyLandmarks": {
       "title": "Repere și Atracții din Jurul Arcului de Triumf",
-      "description": "La vizitarea <strong>Arcului de Triumf</strong>, vizitatorii pot explora cu ușurință reperele istorice și punctele de interes din jur, inclusiv <strong>Piața Marii Adunări Naționale</strong> și <strong>Catedrala „Nașterea Domnului”</strong>.",
+      "description": "Din piață, alege între o plimbare pe axa catedralei și o ieșire pe bulevard spre Grădina Publică Ștefan cel Mare.",
       "items": [
         {
           "name": "Piața Marii Adunări Naționale",
-          "desc": "Piața publică centrală a Chișinăului, gazdă a marilor sărbători naționale și evenimente."
+          "desc": "Piața publică centrală a Chișinăului, gazdă a marilor sărbători naționale și evenimente.",
+          "href": "/ro/piata-marii-adunari-nationale"
         },
         {
           "name": "Catedrala „Nașterea Domnului”",
-          "desc": "Principala catedrală ortodoxă a Moldovei, situată lângă Arcul de Triumf."
+          "desc": "Principala catedrală ortodoxă a Moldovei, situată lângă Arcul de Triumf.",
+          "href": "/ro/catedrala-nasterea-domnului"
         },
         {
-          "name": "Palatul Președinției",
-          "desc": "Reședința oficială a Președintelui Republicii Moldova, cu vedere spre Piața Marii Adunări Naționale."
+          "name": "Clopotnița Catedralei",
+          "desc": "Turnul dintre arc și catedrală este o construcție separată.",
+          "href": "/ro/clopotnita-catedralei"
         },
         {
           "name": "Parcul Central „Ștefan cel Mare”",
-          "desc": "Cel mai vechi parc din Chișinău, la scurtă distanță de mers pe jos de Arcul de Triumf."
+          "desc": "Cel mai vechi parc din Chișinău, la scurtă distanță de mers pe jos de Arcul de Triumf.",
+          "href": "/ro/parcul-stefan-cel-mare"
         }
       ]
     },
     "visitGuide": {
       "title": "Sfaturi pentru vizitare",
       "items": [
-        "Monumentul este accesibil tot timpul anului, ziua.",
-        "O locație excelentă pentru fotografii și plimbări.",
-        "Ofersă vederi panoramice asupra Pieței Marii Adunări Naționale."
+        "De pe aleea din parc, întoarce-te spre piață pentru o fotografie cu arcul pe fundalul centrului civic.",
+        "Pentru a vedea clopotnița de aproape, continuă pe alee spre catedrală.",
+        "Dacă vă întâlniți aici, precizați „lângă arc, pe partea dinspre parc”. Piața este mult mai întinsă."
       ]
     },
     "alsoKnownAs": {
@@ -74,12 +78,22 @@
       {
         "id": "history",
         "title": "Istoria Arcului de Triumf",
-        "content": "Arcul de Triumf din Chișinău a fost construit în perioada 1840–1841 pentru a comemora victoria Imperiului Rus în Războiul Ruso-Turc (1828–1829). În acea perioadă, monumentul marca intrarea în ansamblul central al orașului și devenise un simbol al victoriei și al identității locale. De-a lungul secolelor, Arcul de Triumf a rămas un punct de referință al capitalei, fiind inclus în ceremonii oficiale, parade și evenimente naționale."
+        "content": "În jurul anului 1840, la intrarea în Parcul Catedralei a apărut un monument cu două funcții. Comemora victoria armatei ruse în războiul ruso-turc din 1828–1829 și adăpostea clopotul de 6,4 tone care nu încăpea prin deschiderea clopotniței.",
+        "sources": [
+          {
+            "name": "Muzeul de Istorie a Orașului Chișinău",
+            "href": "https://muzeu.chisinau.md/descopera/expozitie-permanenta/sala-i-primele-mentiuni-documentare-si-evolutia-chisinaului/"
+          },
+          {
+            "name": "Visit Chișinău",
+            "href": "https://visit.chisinau.md/obiective_turistice/arcul-de-triumf/"
+          }
+        ]
       },
       {
         "id": "architecture",
         "title": "Arhitectură și clopotul Arcului de Triumf",
-        "content": "Monumentul are o înălțime de aproximativ 13 metri și este realizat din piatră albă, în stil neoclasic, cu coloane elegante și basoreliefuri care înfățișează scene istorice. Elementul său cel mai cunoscut este clopotul monumental amplasat în arc: acesta a fost turnat din tunuri otomane capturate în timpul războiului ruso-turc și era folosit pentru a anunța marile sărbători și evenimentele publice din Piața Marii Adunări Naționale."
+        "content": "Patru piloni masivi susțin arcul de piatră albă. Privește în sus, la capiteluri. Deși par sculptate în piatră, sunt din ceramică și imită stilul corintic."
       },
       {
         "id": "portile-sfinte",
@@ -332,36 +346,36 @@
     "subtitle": "Informații esențiale pentru planificarea vizitei",
     "items": [
       {
-        "question": "Unde este situat Arcul de Triumf?",
-        "answer": "Arcul de Triumf este situat în Piața Marii Adunări Naționale, Chișinău, Municipiul Chișinău, Republica Moldova."
+        "question": "Cum recunosc Arcul de Triumf din Chișinău pe hartă?",
+        "answer": "Caută „Arcul de Triumf, Chișinău, Republica Moldova” și verifică dacă reperul apare între piața centrală și Parcul Catedralei. Numele singur te poate duce la monumentul din București."
       },
       {
         "question": "Este gratuită vizitarea Arcului de Triumf?",
-        "answer": "Da, Arcul de Triumf este un spațiu public și este gratuit de vizitat pe tot parcursul anului, în timpul orelor de zi."
+        "answer": "Poți vedea gratuit exteriorul de pe aleile publice. Accesul la nivelul ceasului este o chestiune separată."
       },
       {
-        "question": "Cât de înalt este Arcul de Triumf?",
-        "answer": "Arcul de Triumf are o înălțime de aproximativ 13 metri și este realizat din piatră albă, în stil neoclasic, cu coloane și basoreliefuri."
+        "question": "De ce i se spune și Porțile Sfinte?",
+        "answer": "Arcul marca intrarea solemnă în Parcul Catedralei. Numele se înțelege cel mai bine din piață, de unde arcul, clopotnița și catedrala se află pe aceeași axă."
       },
       {
-        "question": "Care este istoria Arcului de Triumf?",
-        "answer": "Arcul de Triumf a fost construit în perioada 1840–1841 pentru a comemora victoria Imperiului Rus în Războiul Ruso-Turc (1828–1829). Clopotul monumental amplasat în arc a fost turnat din tunuri otomane capturate."
+        "question": "Ce legătură are arcul cu un clopot de 6,4 tone?",
+        "answer": "Clopotul era prea mare pentru a trece prin deschiderea clopotniței. Arcul a primit astfel și rol de clopotniță, pe lângă cel de monument al victoriei armatei ruse în războiul ruso-turc."
       },
       {
-        "question": "Unde pot parca mașina lângă Arcul de Triumf?",
-        "answer": "În centrul Chișinăului parcarea este limitată și cu plată. Cele mai apropiate locuri de parcare se află pe străzile adiacente Pieței Marii Adunări Naționale; se recomandă transportul public sau mersul pe jos."
+        "question": "De ce apar anii 1840 și 1841 în ghiduri?",
+        "answer": "Muzeul de Istorie a Orașului Chișinău datează ridicarea arcului în 1840. Ghidul turistic municipal menționează 1841 când descrie proiectul lui Luka Zaușchevici."
       },
       {
-        "question": "Se pot face fotografii la Arcul de Triumf?",
-        "answer": "Da, monumentul este o destinație populară pentru fotografii, mai ales în lumină naturală dimineața și la apus, cu Piața Marii Adunări Naționale în fundal."
+        "question": "De unde se vede forma pătrată a monumentului?",
+        "answer": "Alege un punct în diagonală față de unul dintre piloni, pe alee. Din acest unghi se văd două laturi ale construcției de 13 metri și câte o deschidere pe fiecare."
       },
       {
-        "question": "Când va fi restaurat Arcul de Triumf?",
-        "answer": "Guvernul Republicii Moldova a aprobat în septembrie 2026 măsurile pentru pregătirea restaurării; lucrările sunt planificate să înceapă în perioada martie–aprilie 2027."
+        "question": "Pot vedea arcul fără să intru în catedrală?",
+        "answer": "Da. Poți privi monumentul din spațiul public al pieței sau de pe aleile deschise ale parcului. Dacă un eveniment limitează accesul în piață, urmează indicatoarele pietonale de la fața locului."
       },
       {
-        "question": "Care sunt cele mai bune atracții din apropierea Arcului de Triumf?",
-        "answer": "Atracțiile din apropiere includ Piața Marii Adunări Naționale, Catedrala „Nașterea Domnului”, Palatul Președinției și Parcul Central „Ștefan cel Mare”, toate la distanță scurtă de mers pe jos."
+        "question": "Pe unde continui spre Grădina Publică Ștefan cel Mare?",
+        "answer": "Revino la bulevardul Ștefan cel Mare și Sfânt și urmează-l spre monumentul domnitorului, folosind trecerile marcate. Aleea care trece pe lângă clopotniță te duce în schimb la catedrală."
       }
     ]
   }

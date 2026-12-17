@@ -3,7 +3,7 @@ import { useTranslations, useMessages } from 'next-intl';
 export default function InfoSection() {
   const t = useTranslations('knowledge');
   const messages = useMessages() as any;
-  const sections = (messages?.knowledge?.sections || []) as Array<{ id: string; title: string; content: string }>;
+  const sections = (messages?.knowledge?.sections || []) as Array<{ id: string; title: string; content: string; sources?: { name: string; href: string }[] }>;
 
   return (
     <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -40,6 +40,11 @@ export default function InfoSection() {
                 >
                   {section.content}
                 </p>
+                {section.sources?.map(source => (
+                  <a key={source.href} href={source.href} className="block ml-14 mt-2 text-sm underline underline-offset-4">
+                    {source.name}
+                  </a>
+                ))}
               </div>
             </div>
           ))}

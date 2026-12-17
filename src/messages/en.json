@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Triumphal Arch, Chișinău: History & Visitor Guide",
-    "description": "Discover the history of the Triumphal Arch in Chișinău, how to get there, where to photograph the monument and what to visit nearby. Independent guide."
+    "title": "Triumphal Arch in Chișinău – History and Views from the Square",
+    "description": "Find Chișinău’s Triumphal Arch on Great National Assembly Square. See how it lines up with the cathedral and why a 6.4-tonne bell needed an arch of its own."
   },
   "header": {
     "home": "Home",
@@ -21,7 +21,7 @@
   },
   "intro": {
     "title": "About The Triumphal Arch",
-    "description": "Welcome to <strong>The Triumphal Arch</strong>, widely recognized as the central <strong>The Triumphal Arch landmark</strong> of Chișinău. Located in the heart of <strong>Chișinău</strong>, <strong>Chișinău Municipality</strong>, <strong>Republic of Moldova</strong>, this destination serves as a primary hub for travelers visiting the region. Built in 1840–1841 to commemorate the victory of the Russian Empire in the Russo-Turkish War (1828–1829), it has become a symbol of Moldova's national identity.",
+    "description": "<strong>The Triumphal Arch (Chișinău)</strong> · Moldova — From Great National Assembly Square, look through the arch towards Cathedral Park. The bell tower stands in the opening, with the Nativity Cathedral behind it. Take a few steps sideways to see two of the four archways at once.",
     "breadcrumb": [
       "The Triumphal Arch",
       "Chișinău",
@@ -30,32 +30,36 @@
     ],
     "nearbyLandmarks": {
       "title": "Landmarks & Attractions Around The Triumphal Arch",
-      "description": "When visiting <strong>The Triumphal Arch</strong>, visitors can easily explore surrounding historical landmarks and points of interest, including <strong>Great National Assembly Square</strong> and <strong>Cathedral of Christ's Nativity</strong>.",
+      "description": "From the square, walk into the park for the cathedral or follow the boulevard towards Ștefan cel Mare Public Garden.",
       "items": [
         {
           "name": "Great National Assembly Square",
-          "desc": "The central public square of Chișinău, hosting major national celebrations and events."
+          "desc": "The central public square of Chișinău, hosting major national celebrations and events.",
+          "href": "/en/piata-marii-adunari-nationale"
         },
         {
           "name": "Cathedral of Christ's Nativity",
-          "desc": "The main Orthodox cathedral of Moldova, located adjacent to the Triumphal Arch."
+          "desc": "The main Orthodox cathedral of Moldova, located adjacent to the Triumphal Arch.",
+          "href": "/en/catedrala-nasterea-domnului"
         },
         {
-          "name": "Presidential Palace",
-          "desc": "Official residence of the President of Moldova, overlooking the Great National Assembly Square."
+          "name": "Cathedral Bell Tower",
+          "desc": "The tower between the arch and the cathedral is a separate building.",
+          "href": "/en/clopotnita-catedralei"
         },
         {
           "name": "Ștefan cel Mare Central Park",
-          "desc": "The oldest park in Chișinău, a short walk from the Triumphal Arch."
+          "desc": "The oldest park in Chișinău, a short walk from the Triumphal Arch.",
+          "href": "/en/parcul-stefan-cel-mare"
         }
       ]
     },
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "The monument is accessible year-round during daylight hours.",
-        "Excellent location for photography and leisure walks.",
-        "Provides panoramic views of the Great National Assembly Square."
+        "For a photograph with the square behind the arch, look back from the park path.",
+        "Follow the path towards the bell tower for a closer look at the cathedral precinct.",
+        "Meeting someone? Specify the park side of the arch. The square itself covers a much larger area."
       ]
     },
     "alsoKnownAs": {
@@ -74,12 +78,22 @@
       {
         "id": "history",
         "title": "Historical Background",
-        "content": "The Triumphal Arch in Chișinău was built in 1840–1841 to commemorate the victory of the Russian Empire in the Russo-Turkish War (1828–1829). Over time, the monument underwent modifications and renovations, becoming a symbol of Moldova's resilience and national identity."
+        "content": "Around 1840, a monument at the entrance to Cathedral Park served two purposes. It commemorated the Russian victory in the Russo-Turkish War of 1828–1829 and housed a 6.4-tonne bell too large to pass through the opening in the cathedral bell tower.",
+        "sources": [
+          {
+            "name": "Chișinău City History Museum",
+            "href": "https://muzeu.chisinau.md/descopera/expozitie-permanenta/sala-i-primele-mentiuni-documentare-si-evolutia-chisinaului/"
+          },
+          {
+            "name": "Visit Chișinău",
+            "href": "https://visit.chisinau.md/obiective_turistice/arcul-de-triumf/"
+          }
+        ]
       },
       {
         "id": "architecture",
         "title": "Architecture & Design",
-        "content": "The monument features neoclassical architectural elements with elegant columns and bas-reliefs depicting historical scenes. Its imposing design makes it a landmark in Chișinău's urban landscape."
+        "content": "Four massive piers support the white stone arch. Look up at the capitals. What looks like carved stone is ceramic ornament modelled on the Corinthian style."
       },
       {
         "id": "significance",
@@ -332,16 +346,36 @@
     "subtitle": "Essential information for planning your visit",
     "items": [
       {
-        "question": "Where is The Triumphal Arch located?",
-        "answer": "The Triumphal Arch is located in Great National Assembly Square, Chișinău, Chișinău Municipality, Republic of Moldova."
+        "question": "Which Arcul de Triumf should I select on the map?",
+        "answer": "Search for “Arcul de Triumf, Chișinău, Moldova”. Check that the pin sits between Cathedral Park and Great National Assembly Square. A search for the name alone can bring up Bucharest."
       },
       {
         "question": "Is The Triumphal Arch free to visit?",
-        "answer": "Yes, The Triumphal Arch is a public space and is free to visit year-round during daylight hours."
+        "answer": "Viewing the exterior from the public paths is free. This does not imply access to the clock level."
       },
       {
-        "question": "What are the best nearby attractions around The Triumphal Arch?",
-        "answer": "Nearby attractions include Great National Assembly Square, Cathedral of Christ's Nativity, Presidential Palace, and Ștefan cel Mare Central Park, all within walking distance."
+        "question": "Why is the arch also called the Holy Gates?",
+        "answer": "Porțile Sfinte was the ceremonial gateway to Cathedral Park. From the square you can see how the entrance lines up with the bell tower and cathedral."
+      },
+      {
+        "question": "Why did the arch house a 6.4-tonne bell?",
+        "answer": "The largest bell could not fit through the opening in the cathedral bell tower. The arch doubled as a belfry and a monument commemorating the Russian army’s victory in the Russo-Turkish War."
+      },
+      {
+        "question": "Was the arch built in 1840 or 1841?",
+        "answer": "The Chișinău City History Museum dates its construction to 1840. The municipal visitor guide gives 1841 when describing Luka Zaușchevici’s design."
+      },
+      {
+        "question": "Where can I see the square footprint?",
+        "answer": "Stand diagonally opposite a corner pillar on the pedestrian path. You can see two faces of the 13-metre monument, each with its own opening."
+      },
+      {
+        "question": "Do I have to enter the cathedral to see the arch?",
+        "answer": "No. You can view it from the public square or an open path in the park. If an event restricts access to the square, follow the posted pedestrian diversions."
+      },
+      {
+        "question": "How do I continue to Ștefan cel Mare Public Garden?",
+        "answer": "Return to Ștefan cel Mare și Sfânt Boulevard and follow it towards the statue of Ștefan cel Mare, using marked crossings. The path past the bell tower leads to the cathedral instead."
       }
     ]
   }

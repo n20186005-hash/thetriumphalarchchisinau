@@ -7,7 +7,7 @@ export default function Intro() {
   const items: string[] = messages?.intro?.visitGuide?.items || [];
   const alsoKnownAsItems: string[] = messages?.intro?.alsoKnownAs?.items || [];
   const breadcrumb: string[] = messages?.intro?.breadcrumb || [];
-  const nearbyItems: Array<{ name: string; desc: string }> = messages?.intro?.nearbyLandmarks?.items || [];
+  const nearbyItems: Array<{ name: string; desc: string; href: string }> = messages?.intro?.nearbyLandmarks?.items || [];
 
   return (
     <section className="section-padding">
@@ -121,7 +121,7 @@ export default function Intro() {
                   <div className="flex items-center gap-3 mb-2">
                     <span className="w-2 h-2 rounded-full" style={{ background: 'var(--accent)' }} />
                     <h4 className="font-semibold text-base" style={{ color: 'var(--text-primary)' }}>
-                      {landmark.name}
+                      <a className="underline underline-offset-4" href={landmark.href}>{landmark.name}</a>
                     </h4>
                   </div>
                   <p className="text-sm leading-relaxed ml-5" style={{ color: 'var(--text-secondary)' }}>
